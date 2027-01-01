@@ -60,7 +60,8 @@ These scenarios are illustrative. Each reduction applies to the 53,634 blocked c
 ```
 ├── CaseStudy/   Business case study (PDF)
 ├── Dashboard/   Power BI file and page images
-├── Python/      Data preparation and analysis
+├── Dataset/     Dataset source and documentation
+├── Python/     Data preparation and analysis
 └── README.md
 ```
 
@@ -95,7 +96,20 @@ These scenarios are illustrative. Each reduction applies to the 53,634 blocked c
 *Process Map*
 
 ## Dataset
-BPI Challenge 2019 purchase order event log: 1,595,923 events and 251,734 cases. The data file is not included in this repository.
+This project uses the BPI Challenge 2019 purchase-order event log.
+
+| Attribute | Details |
+|---|---|
+| Events | 1,595,923 |
+| Cases | 251,734 |
+| Process | Purchase-to-Pay |
+| Source | BPI Challenge 2019 |
+
+The original dataset is publicly available through [4TU.ResearchData](https://doi.org/10.4121/uuid:d06aff4b-79f0-45e6-8ec8-e19730c248f1).
+
+For dataset details, source information and citation, see the [Dataset Documentation](Dataset/README.md).
+
+The raw dataset is not included in this repository.
 
 ## Data Preparation and Analysis (Python)
 - `prepare_cases.py` builds one row per case. A case is **blocked** if it has a *Set Payment Block* or *Remove Payment Block* event.
