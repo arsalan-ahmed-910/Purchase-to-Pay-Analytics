@@ -26,3 +26,6 @@ The objective is to organise improvement activities into a structured 90-day pla
 Tasks are organised by project phase and tracked through a Kanban workflow.
 
 This is an independently managed simulation created for practical learning and portfolio demonstration. No actual company implementation or team collaboration is claimed.
+## Jira Board Screenshot
+
+![Jira 90-Day Improvement Board](Jira%2090%20Days%20Improvement.png)
