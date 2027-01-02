@@ -57,11 +57,11 @@ These scenarios are illustrative. Each reduction applies to the 53,634 blocked c
 - Recorded dates cannot show whether goods arrived late or were only posted late.
 
 ## Repository Structure
-```
-├── CaseStudy/   Business case study (PDF)
-├── Dashboard/   Power BI file and page images
-├── Dataset/     Dataset source and documentation
-├── Python/     Data preparation and analysis
+├── CaseStudy/       Business case study (PDF)
+├── Dashboard/       Power BI file and page images
+├── Dataset/         Dataset source and documentation
+├── Jira/            90-day operational improvement plan
+├── Python/          Data preparation and analysis
 └── README.md
 ```
 
@@ -116,7 +116,7 @@ The raw dataset is not included in this repository.
 - `goods_receipt_test.py` compares receipt timing and quantity changes for blocked and unblocked cases.
 
 ## Tools Used
-Python (pandas, Google Colab), ProM Lite, Power BI (DAX)
+Python (pandas, Google Colab), ProM Lite, Power BI (DAX), Jira (90-day operational improvement planning).
 
 ## How to Use This Project
 1. Read the case study for the conclusions.
