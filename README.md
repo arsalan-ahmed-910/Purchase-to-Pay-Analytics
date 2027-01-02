@@ -57,6 +57,9 @@ These scenarios are illustrative. Each reduction applies to the 53,634 blocked c
 - Recorded dates cannot show whether goods arrived late or were only posted late.
 
 ## Repository Structure
+
+```text
+Purchase-to-Pay-Analytics/
 ├── CaseStudy/       Business case study (PDF)
 ├── Dashboard/       Power BI file and page images
 ├── Dataset/         Dataset source and documentation
